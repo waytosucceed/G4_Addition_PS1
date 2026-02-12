@@ -1,0 +1,247 @@
+{
+  "heading": "G4_Addition Of Any Number to 10, 100 and 1000",
+  "topics": [
+    {
+        "heading": "Addition Of Any Number to 10, 100 and 1000",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "A glowing stone shows the number 480. The fairy asks Sophie to add 100.<br>Add and fill in the blank:<br>480 + 100 = ______"
+    ],
+    "input": [""],
+    "answer": ["580"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Leo finds another stone showing 3,670. The fairy tells him to add 10.<br>Add and fill in the blank:<br>3,670 + 10 = ______"
+    ],
+    "input": [""],
+    "answer": ["3,680"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "A glowing stone shows the number 2,840. The fairy asks Sophie to add different numbers to the same stone.<br>Add and fill in the following blanks:<br>2,840 + 10 = ______<br>2,840 + 100 = ______<br>2,840 + 1,000 = ______"
+    ],
+    "input": ["","",""],
+    "answer": ["2,850", "2,940", "3,840"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A glowing stone shows the number 6,520. Leo must add different numbers to unlock the path.<br>Add and fill in the following blanks:<br>6,520 + 10 = ______<br>6,520 + 100 = ______<br>6,520 + 1,000 = ______"
+    ],
+    "input": ["","",""],
+    "answer": ["6,530", "6,620", "7,520"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A glowing stone shows the number 3,460. The fairy asks Sophie to add 20.<br>Add and fill in the blank:<br>3,460 + 20 = ______"
+    ],
+    "input": [""],
+    "answer": ["3,480"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Leo sees another glowing stone showing 7,460. The fairy asks him to add 200.<br>Add and fill in the blank:<br>7,460 + 200 = ______"
+    ],
+    "input": [""],
+    "answer": ["7,660"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "A bright gate lights up with the number 4,315. To open it, Sophie must add 3,000.<br>Add and fill in the blank:<br>4,315 + 3,000 = ______"
+    ],
+    "input": [""],
+    "answer": ["7,315"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "The final stone before the bridge shows 2,730. The fairy asks Leo to add 40.<br>Add and fill in the blank:<br>2,730 + 40 = ______"
+    ],
+    "input": [""],
+    "answer": ["2,770"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A glowing door showed the number 7,140 and asked Sophie to add 10. <br>What will be the new number?"
+    ],
+    "options": [
+      { "text": "7,150" },
+      { "text": "7,160" },
+      { "text": "7,240" },
+      { "text": "7,100" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A floating fairy showed the number 6,720 and asked Leo to add 100.<br>What will be the new number?"
+    ],
+    "options": [
+      { "text": "6,620" },
+      { "text": "6,720" },
+      { "text": "6,920" },
+      { "text": "6,820" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A shining bridge presented the number 2,800 and told Sophie and Leo to add 1,000."
+    ],
+    "options": [
+      { "text": "2,900" },
+      { "text": "3,800" },
+      { "text": "3,000" },
+      { "text": "3,900" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A magical book showed the sum 5,670 + 20. Sophie said the answer is 5,690.\nIs she correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A fairy gate showed 428 + 500. Sophie said the answer is 918.\nIs she correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A magical fountain asks: What is 100 more than the number 340?\nSophie claims that the answer is 430.\nIs her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A fairy dust portal needs an answer: What is 1,000 more than the number 3,100?\nLeo claims that the answer is 5,100. Is his statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "A golden key appears if they solve: What number do you get when you increase 7,450 by 1,000?<br>Sophie says that the answer is 8,500. At the same time, Leo says that the answer is 8,450.<br>Who is right?"
+    ],
+    "options": [
+      { "text": "Sophie is right" },
+      { "text": "Leo is right" },
+      { "text": "Both are right" },
+      { "text": "Neither is right" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "A floating castle asks: Find the total of 8,240 and 100.<br>Sophie says that the answer is 8,340. At the same time, Leo says that the answer is 8,440.<br>Who is right?"
+    ],
+    "options": [
+      { "text": "Sophie is right" },
+      { "text": "Leo is right" },
+      { "text": "Both are right" },
+      { "text": "Neither is right" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "The fairy shows Sophie four glowing steps. Each step looks the same but becomes bigger.<br>Add and fill in the following blanks:<br>5 + 2 = ______<br>50 + 20 = ______<br>500 + 200 = ______<br>5,000 + 2,000 = ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["7", "70", "700", "7,000"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Leo notices another set of glowing steps on the path. The pattern is the same, but the numbers are different.<br>Add and fill in the following blanks:<br>6 + 3 = ______<br>60 + 30 = ______<br>600 + 300 = ______<br>6,000 + 3,000 = ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["9", "90", "900", "9,000"]
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A row of enchanted lanterns stood before them, and to light the way, they had to complete the pattern.<br>Sophie says that the missing numbers are 4, 40, 400, and 4000.<br>Leo says that the missing numbers are 5, 50, 500, and 5000.<br>Who is right?"
+    ],
+    "options": [
+      { "text": "Sophie is right" },
+      { "text": "Leo is right" },
+      { "text": "Both are right" },
+      { "text": "Neither is right" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "The stars above shimmered, revealing a hidden puzzle where they had to fill in the missing parts of the pattern.<br>Sophie says that the missing numbers are 6, 60, 600, and 6000.<br>Leo says that the missing numbers are 5, 50, 500, and 5000.<br>Who is right?"
+    ],
+    "options": [
+      { "text": "Sophie is right" },
+      { "text": "Leo is right" },
+      { "text": "Both are right" },
+      { "text": "Neither is right" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "The fairy shows Sophie a set of sums.<br>Find the missing number in each sum:<br>4 + ______ = 10<br>40 + ______ = 100<br>400 + ______ = 1,000<br>4000 + ______ = 10,000"
+    ],
+    "input": ["","","",""],
+    "answer": ["6", "60", "600", "6,000"]
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "The fairy shows Leo another set of sums.<br>Find the missing number in each sum:<br>______ + 8 = 12<br>______ + 80 = 120<br>______ + 800 = 1,200<br>______ + 8,000 = 12,000"
+    ],
+    "input": ["","","",""],
+    "answer": ["4", "40", "400", "4000"]
+  }
+]
+
+
+
+
+      }
+  ]
+}
